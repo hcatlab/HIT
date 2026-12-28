@@ -11,6 +11,9 @@ on:
       - "hit/**"
       - ".github/workflows/ci-hit.yml"
       - "Dockerfile"
+  # keep the cache warm
+  schedule:
+    - cron: "7 6 * * 1,4"
 
 jobs:
   build:
