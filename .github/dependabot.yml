@@ -12,6 +12,10 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    ignore:
+      # until postgresql-simple allows base 4.22
+      - dependency-name: "haskell"
+        versions: [">=9.14"]
   - package-ecosystem: "docker-compose"
     directory: "/"
     schedule:
